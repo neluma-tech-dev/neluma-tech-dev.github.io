@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policies and terms of service for Neluma Tech apps.">
+  <title>Neluma Tech | App Policies</title>
+  <style>
+    :root {
+      --navy: #082b65;
+      --blue: #0b4da2;
+      --blue-soft: #edf4ff;
+      --ink: #182437;
+      --muted: #5e6b7b;
+      --line: #dbe3ef;
+      --page: #f6f8fc;
+      --card: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--page);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    a { color: inherit; }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 12px;
+      background: #ffffff;
+      color: var(--navy);
+      padding: 10px 14px;
+      border-radius: 6px;
+      z-index: 10;
+    }
+
+    .skip-link:focus { left: 12px; }
+
+    header {
+      color: #ffffff;
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      padding: 56px 20px 64px;
+    }
+
+    .wrap {
+      width: min(960px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .brand {
+      margin: 0 0 16px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      opacity: 0.9;
+    }
+
+    h1 {
+      max-width: 720px;
+      margin: 0;
+      font-size: clamp(2.25rem, 6vw, 3.6rem);
+      line-height: 1.1;
+    }
+
+    .intro {
+      max-width: 680px;
+      margin: 18px 0 0;
+      font-size: 1.15rem;
+      opacity: 0.94;
+    }
+
+    main {
+      margin-top: -30px;
+      padding-bottom: 44px;
+    }
+
+    .card {
+      padding: clamp(22px, 4vw, 36px);
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 10px 24px rgba(12, 37, 79, 0.08);
+    }
+
+    .section-title {
+      margin: 42px 0 14px;
+      color: var(--navy);
+      font-size: 1.25rem;
+    }
+
+    .app-card {
+      display: grid;
+      gap: 22px;
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--blue-soft);
+    }
+
+    .tag {
+      margin: 0 0 8px;
+      color: var(--blue);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    h2 { margin: 0; font-size: 1.65rem; }
+
+    .app-card p { margin: 10px 0 0; color: #36465d; }
+
+    .button {
+      display: inline-block;
+      width: fit-content;
+      padding: 12px 18px;
+      border-radius: 8px;
+      color: #ffffff;
+      background: var(--blue);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .button:hover,
+    .button:focus { background: var(--navy); }
+
+    .muted { color: var(--muted); }
+
+    footer {
+      padding: 0 0 36px;
+      color: var(--muted);
+      font-size: 0.92rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header>
+    <div class="wrap">
+      <p class="brand">Neluma Tech</p>
+      <h1>App Policies</h1>
+      <p class="intro">
+        Find the Privacy Policy and Terms of Service for each Neluma Tech app
+        in one clear place.
+      </p>
+    </div>
+  </header>
+
+  <main id="main-content" class="wrap">
+    <section class="card" aria-labelledby="available-apps">
+      <h2 id="available-apps">Available policies</h2>
+      <p class="muted">
+        Select an app to read its Privacy Policy and Terms of Service.
+      </p>
+
+      <article class="app-card" aria-labelledby="dictionary-title">
+        <div>
+          <p class="tag">English–Turkish Dictionary</p>
+          <h2 id="dictionary-title">Dictionary</h2>
+          <p>
+            An offline English–Turkish dictionary with definitions,
+            translations, pronunciation, and example sentences.
+          </p>
+        </div>
+        <a class="button" href="policy_dictionary.html">
+          Read Dictionary policy and terms
+        </a>
+      </article>
+
+      <h2 class="section-title">Need help?</h2>
+      <p class="muted">
+        For policy or privacy questions, contact
+        <a href="mailto:neluma.tech@outlook.com">neluma.tech@outlook.com</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    © 2026 Neluma Tech. All rights reserved.
+  </footer>
+</body>
+</html>
